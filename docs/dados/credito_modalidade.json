@@ -10,10 +10,10 @@
     },
     "periodicidade": "mensal",
     "licenca": "Open Database License (ODbL) — Banco Central do Brasil",
-    "gerado_em": "2026-11-05T17:29:05.939545+00:00",
+    "gerado_em": "2026-12-05T18:08:02.425051+00:00",
     "periodo": {
       "inicio": "2011-03",
-      "fim": "2026-09"
+      "fim": "2026-10"
     },
     "series_sgs": 61
   },
@@ -204,7 +204,8 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
   ],
   "segmentos": [
     "Total",
@@ -440,7 +441,8 @@
           7353727.0,
           7362252.0,
           7412361.0,
-          7444208.0
+          7437699.0,
+          7466155.0
         ],
         "taxa": [
           27.35,
@@ -628,8 +630,9 @@
           32.97,
           32.63,
           32.06,
-          32.23,
-          32.36
+          32.22,
+          32.38,
+          32.93
         ],
         "spread": [
           17.65,
@@ -817,8 +820,9 @@
           21.64,
           21.16,
           20.85,
-          21.15,
-          21.61
+          21.14,
+          21.64,
+          22.15
         ]
       }
     },
@@ -1011,7 +1015,8 @@
           4602967.0,
           4633191.0,
           4680478.0,
-          4684766.0
+          4687849.0,
+          4718773.0
         ],
         "taxa": [
           36.42,
@@ -1199,8 +1204,9 @@
           38.56,
           38.34,
           37.46,
-          38.17,
-          38.53
+          38.16,
+          38.54,
+          38.4
         ],
         "spread": [
           26.06,
@@ -1388,8 +1394,9 @@
           27.9,
           27.48,
           26.68,
-          27.49,
-          28.02
+          27.48,
+          28.05,
+          28.27
         ]
       },
       "Cheque especial": {
@@ -1580,7 +1587,8 @@
           44842.0,
           44743.0,
           45336.0,
-          46026.0
+          46171.0,
+          46469.0
         ],
         "taxa": [
           145.33,
@@ -1768,8 +1776,9 @@
           137.25,
           139.95,
           137.62,
-          136.34,
-          139.02
+          136.27,
+          138.65,
+          136.14
         ]
       },
       "Crédito pessoal não consignado": {
@@ -1960,7 +1969,8 @@
           395330.0,
           398072.0,
           400387.0,
-          398672.0
+          398606.0,
+          399060.0
         ],
         "taxa": [
           73.87,
@@ -2149,7 +2159,8 @@
           112.17,
           110.97,
           110.37,
-          110.94
+          110.94,
+          113.76
         ]
       },
       "Crédito pessoal consignado": {
@@ -2340,7 +2351,8 @@
           785535.0,
           786589.0,
           792464.0,
-          798200.0
+          798437.0,
+          803989.0
         ],
         "taxa": [
           29.21,
@@ -2528,8 +2540,9 @@
           27.91,
           28.26,
           28.42,
-          28.98,
-          28.53
+          28.93,
+          28.64,
+          28.28
         ]
       },
       "Aquisição de veículos": {
@@ -2720,7 +2733,8 @@
           405632.0,
           409577.0,
           415626.0,
-          417366.0
+          417536.0,
+          421610.0
         ],
         "taxa": [
           27.95,
@@ -2909,7 +2923,8 @@
           26.44,
           26.52,
           26.42,
-          26.18
+          26.18,
+          26.32
         ]
       },
       "Cartão de crédito rotativo": {
@@ -3100,7 +3115,8 @@
           90505.0,
           91691.0,
           96190.0,
-          97760.0
+          97758.0,
+          97511.0
         ],
         "taxa": [
           267.99,
@@ -3289,7 +3305,8 @@
           447.39,
           436.1,
           444.89,
-          451.71
+          451.57,
+          445.99
         ]
       },
       "Cartão de crédito parcelado": {
@@ -3480,7 +3497,8 @@
           90997.0,
           87521.0,
           88183.0,
-          88881.0
+          88874.0,
+          88206.0
         ],
         "taxa": [
           123.32,
@@ -3669,7 +3687,8 @@
           191.42,
           189.41,
           192.08,
-          193.02
+          193.01,
+          194.68
         ]
       },
       "Desconto de cheques": {
@@ -3860,7 +3879,8 @@
           1371.0,
           1345.0,
           1341.0,
-          1340.0
+          1303.0,
+          1299.0
         ],
         "taxa": [
           54.08,
@@ -4049,7 +4069,8 @@
           51.76,
           51.18,
           58.95,
-          53.68
+          53.68,
+          58.24
         ]
       },
       "Crédito rural": {
@@ -4240,7 +4261,8 @@
           562807.0,
           558285.0,
           561298.0,
-          548535.0
+          550873.0,
+          550452.0
         ],
         "taxa": [
           5.95,
@@ -4429,7 +4451,8 @@
           10.48,
           11.09,
           10.97,
-          10.81
+          10.78,
+          10.7
         ]
       },
       "Financiamento imobiliário": {
@@ -4620,7 +4643,8 @@
           1395366.0,
           1414668.0,
           1430924.0,
-          1443006.0
+          1443022.0,
+          1459455.0
         ],
         "taxa": [
           10.68,
@@ -4809,7 +4833,8 @@
           11.22,
           11.3,
           11.28,
-          11.31
+          11.31,
+          10.69
         ]
       },
       "Microcrédito": {
@@ -5000,7 +5025,8 @@
           9147.0,
           9277.0,
           9326.0,
-          9285.0
+          9285.0,
+          9246.0
         ],
         "taxa": [
           27.49,
@@ -5189,7 +5215,8 @@
           50.04,
           50.79,
           50.2,
-          56.48
+          56.48,
+          56.13
         ]
       }
     },
@@ -5382,7 +5409,8 @@
           2750759.0,
           2729062.0,
           2731883.0,
-          2759442.0
+          2749850.0,
+          2747382.0
         ],
         "taxa": [
           19.33,
@@ -5571,7 +5599,8 @@
           20.74,
           20.8,
           19.65,
-          19.36
+          19.4,
+          21.29
         ],
         "spread": [
           10.22,
@@ -5760,7 +5789,8 @@
           8.01,
           8.72,
           7.72,
-          8.11
+          8.14,
+          9.13
         ]
       },
       "Desconto de duplicatas e recebíveis": {
@@ -5951,7 +5981,8 @@
           192137.0,
           176190.0,
           171832.0,
-          189758.0
+          189801.0,
+          176848.0
         ],
         "taxa": [
           35.76,
@@ -6140,7 +6171,8 @@
           18.96,
           19.25,
           18.6,
-          18.65
+          18.65,
+          18.28
         ]
       },
       "Capital de giro": {
@@ -6331,7 +6363,8 @@
           505194.0,
           489636.0,
           484112.0,
-          483923.0
+          483810.0,
+          480990.0
         ],
         "taxa": [
           23.39,
@@ -6520,7 +6553,8 @@
           22.93,
           24.49,
           22.78,
-          24.3
+          24.3,
+          24.41
         ]
       },
       "Conta garantida": {
@@ -6711,7 +6745,8 @@
           48413.0,
           47070.0,
           47422.0,
-          47220.0
+          47249.0,
+          47735.0
         ],
         "taxa": [
           38.81,
@@ -6900,7 +6935,8 @@
           61.62,
           57.38,
           56.15,
-          55.68
+          55.68,
+          56.14
         ]
       },
       "Cheque especial": {
@@ -7091,7 +7127,8 @@
           21818.0,
           21144.0,
           21038.0,
-          21354.0
+          21457.0,
+          21798.0
         ],
         "taxa": [
           167.39,
@@ -7279,8 +7316,9 @@
           343.35,
           352.79,
           336.25,
-          344.7,
-          357.22
+          344.07,
+          361.83,
+          365.78
         ]
       },
       "Aquisição de veículos": {
@@ -7471,7 +7509,8 @@
           135957.0,
           133874.0,
           132692.0,
-          131735.0
+          131738.0,
+          130517.0
         ],
         "taxa": [
           21.13,
@@ -7660,7 +7699,8 @@
           18.75,
           18.92,
           18.82,
-          18.59
+          18.59,
+          18.25
         ]
       },
       "Vendor": {
@@ -7851,7 +7891,8 @@
           3398.0,
           2854.0,
           2507.0,
-          2735.0
+          2735.0,
+          2414.0
         ],
         "taxa": [
           18.21,
@@ -8040,7 +8081,8 @@
           19.67,
           17.57,
           18.39,
-          19.34
+          19.34,
+          18.93
         ]
       },
       "Compror": {
@@ -8231,7 +8273,8 @@
           18423.0,
           17127.0,
           17081.0,
-          18889.0
+          18889.0,
+          18210.0
         ],
         "taxa": [
           17.21,
@@ -8420,7 +8463,8 @@
           17.11,
           16.94,
           17.07,
-          16.35
+          16.35,
+          16.17
         ]
       },
       "Cartão de crédito rotativo": {
@@ -8611,7 +8655,8 @@
           11205.0,
           8567.0,
           8725.0,
-          11176.0
+          11196.0,
+          8277.0
         ],
         "taxa": [
           233.26,
@@ -8800,7 +8845,8 @@
           146.06,
           230.25,
           203.5,
-          166.8
+          166.8,
+          250.68
         ]
       },
       "Cartão de crédito parcelado": {
@@ -8991,7 +9037,8 @@
           3957.0,
           4076.0,
           4142.0,
-          4181.0
+          4196.0,
+          4249.0
         ],
         "taxa": [
           94.66,
@@ -9180,7 +9227,8 @@
           156.02,
           158.28,
           156.43,
-          160.54
+          160.54,
+          161.59
         ]
       },
       "Adiantamento sobre contratos de câmbio (ACC)": {
@@ -9371,7 +9419,8 @@
           118892.0,
           121782.0,
           126053.0,
-          126915.0
+          126915.0,
+          129228.0
         ],
         "taxa": [
           3.09,
@@ -9560,7 +9609,8 @@
           5.52,
           5.86,
           5.44,
-          5.95
+          5.95,
+          6.08
         ]
       },
       "Financiamento a importações": {
@@ -9751,7 +9801,8 @@
           8609.0,
           8175.0,
           7941.0,
-          7680.0
+          7680.0,
+          8481.0
         ],
         "taxa": [
           13.07,
@@ -9940,7 +9991,8 @@
           10.62,
           10.31,
           13.9,
-          9.4
+          9.4,
+          11.6
         ]
       },
       "Financiamento a exportações": {
@@ -10131,7 +10183,8 @@
           130065.0,
           129425.0,
           130193.0,
-          126842.0
+          126919.0,
+          127066.0
         ],
         "taxa": [
           13.51,
@@ -10320,7 +10373,8 @@
           14.74,
           13.91,
           14.3,
-          13.84
+          13.84,
+          12.65
         ]
       },
       "Repasse externo": {
@@ -10511,7 +10565,8 @@
           28513.0,
           27884.0,
           28148.0,
-          28102.0
+          28102.0,
+          29632.0
         ],
         "taxa": [
           17.69,
@@ -10700,7 +10755,8 @@
           15.51,
           13.87,
           14.51,
-          12.24
+          12.24,
+          15.97
         ]
       },
       "Crédito rural": {
@@ -10891,7 +10947,8 @@
           126946.0,
           127612.0,
           127422.0,
-          128923.0
+          129016.0,
+          130609.0
         ],
         "taxa": [
           8.61,
@@ -11080,7 +11137,8 @@
           12.55,
           12.04,
           11.63,
-          12.03
+          12.06,
+          13.01
         ]
       },
       "Financiamento imobiliário": {
@@ -11271,7 +11329,8 @@
           77415.0,
           78011.0,
           78971.0,
-          79895.0
+          79863.0,
+          80782.0
         ],
         "taxa": [
           11.94,
@@ -11460,7 +11519,8 @@
           12.22,
           12.6,
           12.2,
-          12.25
+          12.25,
+          11.98
         ]
       },
       "Financiamento com recursos do BNDES": {
@@ -11651,7 +11711,8 @@
           490995.0,
           494597.0,
           496554.0,
-          496366.0
+          496352.0,
+          500449.0
         ],
         "taxa": [
           9.51,
@@ -11840,7 +11901,8 @@
           14.93,
           13.24,
           11.73,
-          9.36
+          9.36,
+          15.31
         ]
       }
     }
@@ -12034,10 +12096,11 @@
         821435.0,
         831423.0,
         839403.0,
-        835695.0
+        835984.0,
+        841476.0
       ],
-      "saldo_ultimo": 835695.0,
-      "part_saldo_segmento_pct": 17.838564402149434
+      "saldo_ultimo": 841476.0,
+      "part_saldo_segmento_pct": 17.83251705475131
     },
     "PJ": {
       "saldo": [
@@ -12227,10 +12290,11 @@
         828822.0,
         841038.0,
         847050.0,
-        853748.0
+        843932.0,
+        850097.0
       ],
-      "saldo_ultimo": 853748.0,
-      "part_saldo_segmento_pct": 30.939153640482388
+      "saldo_ultimo": 850097.0,
+      "part_saldo_segmento_pct": 30.942075037253648
     }
   },
   "kpis": {
@@ -12238,331 +12302,331 @@
       {
         "segmento": "PF",
         "modalidade": "Financiamento imobiliário",
-        "saldo_ultimo": 1443006.0,
-        "part_saldo_segmento_pct": 30.802093423662996,
-        "taxa_ultima": 11.31,
-        "taxa_media_periodo": 9.206363636363635,
-        "var_taxa_12m_pp": 0.9400000000000013,
-        "yoy_saldo_pct": 13.662346255183898,
-        "cagr_saldo_aa_pct": 16.11191894574069
+        "saldo_ultimo": 1459455.0,
+        "part_saldo_segmento_pct": 30.928696930324897,
+        "taxa_ultima": 10.69,
+        "taxa_media_periodo": 9.214255319148936,
+        "var_taxa_12m_pp": 0.2699999999999996,
+        "yoy_saldo_pct": 13.649584050722208,
+        "cagr_saldo_aa_pct": 16.103618375529074
       },
       {
         "segmento": "PF",
         "modalidade": "Crédito pessoal consignado",
-        "saldo_ultimo": 798200.0,
-        "part_saldo_segmento_pct": 17.03820425609305,
-        "taxa_ultima": 28.53,
-        "taxa_media_periodo": 25.260427807486636,
-        "var_taxa_12m_pp": 1.740000000000002,
-        "yoy_saldo_pct": 11.404362104651987,
-        "cagr_saldo_aa_pct": 11.760270191978828
+        "saldo_ultimo": 803989.0,
+        "part_saldo_segmento_pct": 17.03809443683771,
+        "taxa_ultima": 28.28,
+        "taxa_media_periodo": 25.276808510638297,
+        "var_taxa_12m_pp": 1.0899999999999999,
+        "yoy_saldo_pct": 10.670487879075697,
+        "cagr_saldo_aa_pct": 11.7456471631602
       },
       {
         "segmento": "PF",
         "modalidade": "Crédito rural",
-        "saldo_ultimo": 548535.0,
-        "part_saldo_segmento_pct": 11.7089092603558,
-        "taxa_ultima": 10.81,
-        "taxa_media_periodo": 7.921818181818183,
-        "var_taxa_12m_pp": -1.0899999999999999,
-        "yoy_saldo_pct": 0.7299471132657498,
-        "cagr_saldo_aa_pct": 14.56058505915463
+        "saldo_ultimo": 550452.0,
+        "part_saldo_segmento_pct": 11.66515108906489,
+        "taxa_ultima": 10.7,
+        "taxa_media_periodo": 7.936436170212767,
+        "var_taxa_12m_pp": -0.9900000000000002,
+        "yoy_saldo_pct": 0.2661245812772828,
+        "cagr_saldo_aa_pct": 14.50297032471164
       },
       {
         "segmento": "PJ",
         "modalidade": "Financiamento com recursos do BNDES",
-        "saldo_ultimo": 496366.0,
-        "part_saldo_segmento_pct": 17.987912048885246,
-        "taxa_ultima": 9.36,
-        "taxa_media_periodo": 10.235935828877006,
-        "var_taxa_12m_pp": -2.26,
-        "yoy_saldo_pct": 9.22057289718392,
-        "cagr_saldo_aa_pct": 2.491396356165554
+        "saldo_ultimo": 500449.0,
+        "part_saldo_segmento_pct": 18.215486597786548,
+        "taxa_ultima": 15.31,
+        "taxa_media_periodo": 10.262925531914894,
+        "var_taxa_12m_pp": 1.0,
+        "yoy_saldo_pct": 8.360760096657692,
+        "cagr_saldo_aa_pct": 2.5317963295014456
       },
       {
         "segmento": "PJ",
         "modalidade": "Capital de giro",
-        "saldo_ultimo": 483923.0,
-        "part_saldo_segmento_pct": 17.536987550381564,
-        "taxa_ultima": 24.3,
-        "taxa_media_periodo": 20.720855614973264,
-        "var_taxa_12m_pp": -0.5500000000000007,
-        "yoy_saldo_pct": -1.3147215367987464,
-        "cagr_saldo_aa_pct": 4.327296806221859
+        "saldo_ultimo": 480990.0,
+        "part_saldo_segmento_pct": 17.507212320674736,
+        "taxa_ultima": 24.41,
+        "taxa_media_periodo": 20.740478723404255,
+        "var_taxa_12m_pp": -0.9800000000000004,
+        "yoy_saldo_pct": -3.1195742812370364,
+        "cagr_saldo_aa_pct": 4.262982549184713
       },
       {
         "segmento": "PF",
         "modalidade": "Aquisição de veículos",
-        "saldo_ultimo": 417366.0,
-        "part_saldo_segmento_pct": 8.909004206400063,
-        "taxa_ultima": 26.18,
-        "taxa_media_periodo": 24.155935828877006,
-        "var_taxa_12m_pp": -1.120000000000001,
-        "yoy_saldo_pct": 9.876530209293133,
-        "cagr_saldo_aa_pct": 6.843614988923208
+        "saldo_ultimo": 421610.0,
+        "part_saldo_segmento_pct": 8.93473790750265,
+        "taxa_ultima": 26.32,
+        "taxa_media_periodo": 24.167446808510636,
+        "var_taxa_12m_pp": -1.1099999999999994,
+        "yoy_saldo_pct": 9.43319827548168,
+        "cagr_saldo_aa_pct": 6.875164303378312
       },
       {
         "segmento": "PF",
         "modalidade": "Crédito pessoal não consignado",
-        "saldo_ultimo": 398672.0,
-        "part_saldo_segmento_pct": 8.509966132780164,
-        "taxa_ultima": 110.94,
-        "taxa_media_periodo": 99.56673796791443,
-        "var_taxa_12m_pp": 9.840000000000003,
-        "yoy_saldo_pct": 6.779515748875076,
-        "cagr_saldo_aa_pct": 12.10351203002773
+        "saldo_ultimo": 399060.0,
+        "part_saldo_segmento_pct": 8.456859442062587,
+        "taxa_ultima": 113.76,
+        "taxa_media_periodo": 99.64223404255318,
+        "var_taxa_12m_pp": 12.64,
+        "yoy_saldo_pct": 4.298871964287576,
+        "cagr_saldo_aa_pct": 12.042034194899687
       },
       {
         "segmento": "PJ",
         "modalidade": "Desconto de duplicatas e recebíveis",
-        "saldo_ultimo": 189758.0,
-        "part_saldo_segmento_pct": 6.876680140405197,
-        "taxa_ultima": 18.65,
-        "taxa_media_periodo": 22.899251336898395,
-        "var_taxa_12m_pp": -1.0100000000000016,
-        "yoy_saldo_pct": -1.4039280889535433,
-        "cagr_saldo_aa_pct": 14.950774778560971
-      },
-      {
-        "segmento": "PJ",
-        "modalidade": "Aquisição de veículos",
-        "saldo_ultimo": 131735.0,
-        "part_saldo_segmento_pct": 4.7739724190615345,
-        "taxa_ultima": 18.59,
-        "taxa_media_periodo": 17.626042780748666,
-        "var_taxa_12m_pp": -0.030000000000001137,
-        "yoy_saldo_pct": -6.927370354670059,
-        "cagr_saldo_aa_pct": 15.361990632861255
+        "saldo_ultimo": 176848.0,
+        "part_saldo_segmento_pct": 6.436964353701087,
+        "taxa_ultima": 18.28,
+        "taxa_media_periodo": 22.874680851063832,
+        "var_taxa_12m_pp": -1.7199999999999989,
+        "yoy_saldo_pct": -2.2512588367298414,
+        "cagr_saldo_aa_pct": 14.34697423478033
       },
       {
         "segmento": "PJ",
         "modalidade": "Crédito rural",
-        "saldo_ultimo": 128923.0,
-        "part_saldo_segmento_pct": 4.672067758626563,
-        "taxa_ultima": 12.03,
-        "taxa_media_periodo": 9.6,
-        "var_taxa_12m_pp": -1.3900000000000006,
-        "yoy_saldo_pct": 29.30704191448603,
-        "cagr_saldo_aa_pct": 8.081336682914465
+        "saldo_ultimo": 130609.0,
+        "part_saldo_segmento_pct": 4.753943936445678,
+        "taxa_ultima": 13.01,
+        "taxa_media_periodo": 9.618297872340426,
+        "var_taxa_12m_pp": -0.5999999999999996,
+        "yoy_saldo_pct": 27.89506668494546,
+        "cagr_saldo_aa_pct": 8.12654362723897
+      },
+      {
+        "segmento": "PJ",
+        "modalidade": "Aquisição de veículos",
+        "saldo_ultimo": 130517.0,
+        "part_saldo_segmento_pct": 4.750595293992609,
+        "taxa_ultima": 18.25,
+        "taxa_media_periodo": 17.62936170212766,
+        "var_taxa_12m_pp": -0.879999999999999,
+        "yoy_saldo_pct": -7.7800859193940415,
+        "cagr_saldo_aa_pct": 15.205173635068036
       },
       {
         "segmento": "PJ",
         "modalidade": "Adiantamento sobre contratos de câmbio (ACC)",
-        "saldo_ultimo": 126915.0,
-        "part_saldo_segmento_pct": 4.599299423579114,
-        "taxa_ultima": 5.95,
-        "taxa_media_periodo": 4.121711229946524,
-        "var_taxa_12m_pp": 0.1299999999999999,
-        "yoy_saldo_pct": 4.545417102564309,
-        "cagr_saldo_aa_pct": 9.294185796424138
+        "saldo_ultimo": 129228.0,
+        "part_saldo_segmento_pct": 4.703677901362097,
+        "taxa_ultima": 6.08,
+        "taxa_media_periodo": 4.1321276595744685,
+        "var_taxa_12m_pp": 0.20999999999999996,
+        "yoy_saldo_pct": 8.677150786308975,
+        "cagr_saldo_aa_pct": 9.368937927016407
       },
       {
         "segmento": "PJ",
         "modalidade": "Financiamento a exportações",
-        "saldo_ultimo": 126842.0,
-        "part_saldo_segmento_pct": 4.596653961199402,
-        "taxa_ultima": 13.84,
-        "taxa_media_periodo": 12.767326203208555,
-        "var_taxa_12m_pp": -0.9499999999999993,
-        "yoy_saldo_pct": -8.732974046438668,
-        "cagr_saldo_aa_pct": 8.02784558282712
+        "saldo_ultimo": 127066.0,
+        "part_saldo_segmento_pct": 4.6249848037149555,
+        "taxa_ultima": 12.65,
+        "taxa_media_periodo": 12.766702127659576,
+        "var_taxa_12m_pp": -2.3499999999999996,
+        "yoy_saldo_pct": -9.278747983036084,
+        "cagr_saldo_aa_pct": 7.995473386320429
       },
       {
         "segmento": "PF",
         "modalidade": "Cartão de crédito rotativo",
-        "saldo_ultimo": 97760.0,
-        "part_saldo_segmento_pct": 2.086763778596412,
-        "taxa_ultima": 451.71,
-        "taxa_media_periodo": 361.7050267379679,
-        "var_taxa_12m_pp": 3.6499999999999773,
-        "yoy_saldo_pct": 21.42741805264008,
-        "cagr_saldo_aa_pct": 9.380284069075673
+        "saldo_ultimo": 97511.0,
+        "part_saldo_segmento_pct": 2.0664482059213274,
+        "taxa_ultima": 445.99,
+        "taxa_media_periodo": 362.1526063829787,
+        "var_taxa_12m_pp": -1.099999999999966,
+        "yoy_saldo_pct": 17.61633657395123,
+        "cagr_saldo_aa_pct": 9.309961645335797
       },
       {
         "segmento": "PF",
         "modalidade": "Cartão de crédito parcelado",
-        "saldo_ultimo": 88881.0,
-        "part_saldo_segmento_pct": 1.8972345683861265,
-        "taxa_ultima": 193.02,
-        "taxa_media_periodo": 153.874385026738,
-        "var_taxa_12m_pp": 10.090000000000003,
-        "yoy_saldo_pct": 9.553802539134715,
-        "cagr_saldo_aa_pct": 17.256291885419863
+        "saldo_ultimo": 88206.0,
+        "part_saldo_segmento_pct": 1.86925711408453,
+        "taxa_ultima": 194.68,
+        "taxa_media_periodo": 154.09138297872343,
+        "var_taxa_12m_pp": 7.280000000000001,
+        "yoy_saldo_pct": 4.022642844507351,
+        "cagr_saldo_aa_pct": 17.09921557882643
       },
       {
         "segmento": "PJ",
         "modalidade": "Financiamento imobiliário",
-        "saldo_ultimo": 79895.0,
-        "part_saldo_segmento_pct": 2.8953317373584952,
-        "taxa_ultima": 12.25,
-        "taxa_media_periodo": 10.810802139037435,
-        "var_taxa_12m_pp": -0.15000000000000036,
-        "yoy_saldo_pct": 12.756858981596487,
-        "cagr_saldo_aa_pct": 7.822585690298189
+        "saldo_ultimo": 80782.0,
+        "part_saldo_segmento_pct": 2.9403264635205444,
+        "taxa_ultima": 11.98,
+        "taxa_media_periodo": 10.817021276595746,
+        "var_taxa_12m_pp": -0.03999999999999915,
+        "yoy_saldo_pct": 12.37514954233092,
+        "cagr_saldo_aa_pct": 7.855556641098582
       },
       {
         "segmento": "PJ",
         "modalidade": "Conta garantida",
-        "saldo_ultimo": 47220.0,
-        "part_saldo_segmento_pct": 1.71121552835682,
-        "taxa_ultima": 55.68,
-        "taxa_media_periodo": 44.052406417112294,
-        "var_taxa_12m_pp": -4.090000000000003,
-        "yoy_saldo_pct": 4.275240703118088,
-        "cagr_saldo_aa_pct": 0.6277375966596166
+        "saldo_ultimo": 47735.0,
+        "part_saldo_segmento_pct": 1.7374722554053277,
+        "taxa_ultima": 56.14,
+        "taxa_media_periodo": 44.11670212765958,
+        "var_taxa_12m_pp": -5.119999999999997,
+        "yoy_saldo_pct": 8.4713795532529,
+        "cagr_saldo_aa_pct": 0.694437914520063
       },
       {
         "segmento": "PF",
         "modalidade": "Cheque especial",
-        "saldo_ultimo": 46026.0,
-        "part_saldo_segmento_pct": 0.9824610236669238,
-        "taxa_ultima": 139.02,
-        "taxa_media_periodo": 173.99229946524068,
-        "var_taxa_12m_pp": -1.7099999999999795,
-        "yoy_saldo_pct": 8.141256079509418,
-        "cagr_saldo_aa_pct": 5.127222300552581
+        "saldo_ultimo": 46469.0,
+        "part_saldo_segmento_pct": 0.9847687100015194,
+        "taxa_ultima": 136.14,
+        "taxa_media_periodo": 173.7886170212766,
+        "var_taxa_12m_pp": -2.9700000000000273,
+        "yoy_saldo_pct": 8.195767072574455,
+        "cagr_saldo_aa_pct": 5.16374014736749
       },
       {
         "segmento": "PJ",
         "modalidade": "Repasse externo",
-        "saldo_ultimo": 28102.0,
-        "part_saldo_segmento_pct": 1.0183942985574619,
-        "taxa_ultima": 12.24,
-        "taxa_media_periodo": 12.765454545454546,
-        "var_taxa_12m_pp": -3.049999999999999,
-        "yoy_saldo_pct": -11.49533887629126,
-        "cagr_saldo_aa_pct": 8.22576640192163
+        "saldo_ultimo": 29632.0,
+        "part_saldo_segmento_pct": 1.0785540561887643,
+        "taxa_ultima": 15.97,
+        "taxa_media_periodo": 12.782499999999999,
+        "var_taxa_12m_pp": 1.3399999999999999,
+        "yoy_saldo_pct": -8.911499800190592,
+        "cagr_saldo_aa_pct": 8.548678961137114
       },
       {
         "segmento": "PJ",
         "modalidade": "Cheque especial",
-        "saldo_ultimo": 21354.0,
-        "part_saldo_segmento_pct": 0.773852104882074,
-        "taxa_ultima": 357.22,
-        "taxa_media_periodo": 282.30160427807493,
-        "var_taxa_12m_pp": 4.890000000000043,
-        "yoy_saldo_pct": 12.70980681938141,
-        "cagr_saldo_aa_pct": 2.509672266241747
+        "saldo_ultimo": 21798.0,
+        "part_saldo_segmento_pct": 0.7934098716523585,
+        "taxa_ultima": 365.78,
+        "taxa_media_periodo": 282.7668085106383,
+        "var_taxa_12m_pp": 10.939999999999998,
+        "yoy_saldo_pct": 16.960884262488605,
+        "cagr_saldo_aa_pct": 2.631529849673875
       },
       {
         "segmento": "PJ",
         "modalidade": "Compror",
-        "saldo_ultimo": 18889.0,
-        "part_saldo_segmento_pct": 0.684522450553409,
-        "taxa_ultima": 16.35,
-        "taxa_media_periodo": 16.346844919786093,
-        "var_taxa_12m_pp": -1.2799999999999976,
-        "yoy_saldo_pct": 12.174119603301857,
-        "cagr_saldo_aa_pct": 3.39744566264637
-      },
-      {
-        "segmento": "PJ",
-        "modalidade": "Cartão de crédito rotativo",
-        "saldo_ultimo": 11176.0,
-        "part_saldo_segmento_pct": 0.40500941857085604,
-        "taxa_ultima": 166.8,
-        "taxa_media_periodo": 217.49866310160428,
-        "var_taxa_12m_pp": -3.329999999999984,
-        "yoy_saldo_pct": 18.56566942499469,
-        "cagr_saldo_aa_pct": 17.261970527410718
+        "saldo_ultimo": 18210.0,
+        "part_saldo_segmento_pct": 0.6628128159826336,
+        "taxa_ultima": 16.17,
+        "taxa_media_periodo": 16.345904255319148,
+        "var_taxa_12m_pp": 1.1100000000000012,
+        "yoy_saldo_pct": 6.193142057382794,
+        "cagr_saldo_aa_pct": 3.136397928762902
       },
       {
         "segmento": "PF",
         "modalidade": "Microcrédito",
-        "saldo_ultimo": 9285.0,
-        "part_saldo_segmento_pct": 0.19819559824332741,
-        "taxa_ultima": 56.48,
-        "taxa_media_periodo": 33.045935828877,
-        "var_taxa_12m_pp": 4.479999999999997,
-        "yoy_saldo_pct": 0.33499027447589924,
-        "cagr_saldo_aa_pct": 9.079921225233889
+        "saldo_ultimo": 9246.0,
+        "part_saldo_segmento_pct": 0.19594076680526906,
+        "taxa_ultima": 56.13,
+        "taxa_media_periodo": 33.16872340425532,
+        "var_taxa_12m_pp": 1.1200000000000045,
+        "yoy_saldo_pct": 0.532782429052947,
+        "cagr_saldo_aa_pct": 8.999791115171574
       },
       {
         "segmento": "PJ",
         "modalidade": "Financiamento a importações",
-        "saldo_ultimo": 7680.0,
-        "part_saldo_segmento_pct": 0.27831713803008,
-        "taxa_ultima": 9.4,
-        "taxa_media_periodo": 10.759144385026739,
-        "var_taxa_12m_pp": -1.2599999999999998,
-        "yoy_saldo_pct": 12.974404236540149,
-        "cagr_saldo_aa_pct": 3.7693958485635726
+        "saldo_ultimo": 8481.0,
+        "part_saldo_segmento_pct": 0.30869387657049513,
+        "taxa_ultima": 11.6,
+        "taxa_media_periodo": 10.763617021276595,
+        "var_taxa_12m_pp": -0.4399999999999995,
+        "yoy_saldo_pct": 19.652934537246058,
+        "cagr_saldo_aa_pct": 4.411473118977227
+      },
+      {
+        "segmento": "PJ",
+        "modalidade": "Cartão de crédito rotativo",
+        "saldo_ultimo": 8277.0,
+        "part_saldo_segmento_pct": 0.301268625913688,
+        "taxa_ultima": 250.68,
+        "taxa_media_periodo": 217.6751595744681,
+        "var_taxa_12m_pp": -29.54000000000002,
+        "yoy_saldo_pct": 35.79983593109106,
+        "cagr_saldo_aa_pct": 14.926078161165623
       },
       {
         "segmento": "PJ",
         "modalidade": "Cartão de crédito parcelado",
-        "saldo_ultimo": 4181.0,
-        "part_saldo_segmento_pct": 0.15151613985726098,
-        "taxa_ultima": 160.54,
-        "taxa_media_periodo": 106.39786096256685,
-        "var_taxa_12m_pp": 14.169999999999987,
-        "yoy_saldo_pct": 17.082049845981516,
-        "cagr_saldo_aa_pct": 29.842419765397278
+        "saldo_ultimo": 4249.0,
+        "part_saldo_segmento_pct": 0.15465632372928118,
+        "taxa_ultima": 161.59,
+        "taxa_media_periodo": 106.69143617021277,
+        "var_taxa_12m_pp": 16.55000000000001,
+        "yoy_saldo_pct": 28.059071729957807,
+        "cagr_saldo_aa_pct": 29.795523274425605
       },
       {
         "segmento": "PJ",
         "modalidade": "Vendor",
-        "saldo_ultimo": 2735.0,
-        "part_saldo_segmento_pct": 0.09911424121253498,
-        "taxa_ultima": 19.34,
-        "taxa_media_periodo": 14.997967914438503,
-        "var_taxa_12m_pp": 1.5399999999999991,
-        "yoy_saldo_pct": -25.55797495917257,
-        "cagr_saldo_aa_pct": -4.822455841305995
+        "saldo_ultimo": 2414.0,
+        "part_saldo_segmento_pct": 0.08786546610555067,
+        "taxa_ultima": 18.93,
+        "taxa_media_periodo": 15.018882978723406,
+        "var_taxa_12m_pp": 3.6899999999999995,
+        "yoy_saldo_pct": -35.402729462135405,
+        "cagr_saldo_aa_pct": -5.55696805645538
       },
       {
         "segmento": "PF",
         "modalidade": "Desconto de cheques",
-        "saldo_ultimo": 1340.0,
-        "part_saldo_segmento_pct": 0.028603349665703687,
-        "taxa_ultima": 53.68,
-        "taxa_media_periodo": 47.47283422459894,
-        "var_taxa_12m_pp": 12.200000000000003,
-        "yoy_saldo_pct": -10.307898259705484,
-        "cagr_saldo_aa_pct": -0.26378946495377864
+        "saldo_ultimo": 1299.0,
+        "part_saldo_segmento_pct": 0.027528342643310028,
+        "taxa_ultima": 58.24,
+        "taxa_media_periodo": 47.53010638297872,
+        "var_taxa_12m_pp": 18.260000000000005,
+        "yoy_saldo_pct": -12.46630727762803,
+        "cagr_saldo_aa_pct": -0.4610702629824326
       }
     ],
     "totais": {
-      "mes_ref": "2026-09",
-      "meses_cobertos": 187,
-      "saldo_total": 7444208.0,
-      "taxa_media_aa": 32.36,
-      "spread_medio_pp": 21.61,
-      "saldo_pf": 4684766.0,
-      "saldo_pj": 2759442.0,
-      "yoy_saldo_total_pct": 8.631671726712309,
+      "mes_ref": "2026-10",
+      "meses_cobertos": 188,
+      "saldo_total": 7466155.0,
+      "taxa_media_aa": 32.93,
+      "spread_medio_pp": 22.15,
+      "saldo_pf": 4718773.0,
+      "saldo_pj": 2747382.0,
+      "yoy_saldo_total_pct": 7.831859161170485,
       "maior_saldo": {
         "segmento": "PF",
         "modalidade": "Financiamento imobiliário",
-        "saldo_ultimo": 1443006.0,
-        "part_saldo_segmento_pct": 30.802093423662996,
-        "taxa_ultima": 11.31,
-        "taxa_media_periodo": 9.206363636363635,
-        "var_taxa_12m_pp": 0.9400000000000013,
-        "yoy_saldo_pct": 13.662346255183898,
-        "cagr_saldo_aa_pct": 16.11191894574069
+        "saldo_ultimo": 1459455.0,
+        "part_saldo_segmento_pct": 30.928696930324897,
+        "taxa_ultima": 10.69,
+        "taxa_media_periodo": 9.214255319148936,
+        "var_taxa_12m_pp": 0.2699999999999996,
+        "yoy_saldo_pct": 13.649584050722208,
+        "cagr_saldo_aa_pct": 16.103618375529074
       },
       "mais_cara": {
         "segmento": "PF",
         "modalidade": "Cartão de crédito rotativo",
-        "saldo_ultimo": 97760.0,
-        "part_saldo_segmento_pct": 2.086763778596412,
-        "taxa_ultima": 451.71,
-        "taxa_media_periodo": 361.7050267379679,
-        "var_taxa_12m_pp": 3.6499999999999773,
-        "yoy_saldo_pct": 21.42741805264008,
-        "cagr_saldo_aa_pct": 9.380284069075673
+        "saldo_ultimo": 97511.0,
+        "part_saldo_segmento_pct": 2.0664482059213274,
+        "taxa_ultima": 445.99,
+        "taxa_media_periodo": 362.1526063829787,
+        "var_taxa_12m_pp": -1.099999999999966,
+        "yoy_saldo_pct": 17.61633657395123,
+        "cagr_saldo_aa_pct": 9.309961645335797
       },
       "mais_barata": {
         "segmento": "PJ",
         "modalidade": "Adiantamento sobre contratos de câmbio (ACC)",
-        "saldo_ultimo": 126915.0,
-        "part_saldo_segmento_pct": 4.599299423579114,
-        "taxa_ultima": 5.95,
-        "taxa_media_periodo": 4.121711229946524,
-        "var_taxa_12m_pp": 0.1299999999999999,
-        "yoy_saldo_pct": 4.545417102564309,
-        "cagr_saldo_aa_pct": 9.294185796424138
+        "saldo_ultimo": 129228.0,
+        "part_saldo_segmento_pct": 4.703677901362097,
+        "taxa_ultima": 6.08,
+        "taxa_media_periodo": 4.1321276595744685,
+        "var_taxa_12m_pp": 0.20999999999999996,
+        "yoy_saldo_pct": 8.677150786308975,
+        "cagr_saldo_aa_pct": 9.368937927016407
       }
     }
   },
@@ -12570,18 +12634,18 @@
     "Total": {
       "Total": {
         "saldo": {
-          "media": 3962924.705882353,
-          "mediana": 3235610.0,
-          "desvio_padrao": 1563393.7584331243,
-          "coef_variacao_pct": 39.45050371793606,
+          "media": 3981524.287234043,
+          "mediana": 3241154.0,
+          "desvio_padrao": 1579926.7500271967,
+          "coef_variacao_pct": 39.68145453973279,
           "minimo": 1759678.0,
-          "maximo": 7444208.0
+          "maximo": 7466155.0
         },
         "taxa": {
-          "media": 26.462673796791446,
-          "mediana": 26.8,
-          "desvio_padrao": 4.089283045122568,
-          "coef_variacao_pct": 15.453022912667224,
+          "media": 26.497127659574467,
+          "mediana": 26.810000000000002,
+          "desvio_padrao": 4.105598140413618,
+          "coef_variacao_pct": 15.494502623683825,
           "minimo": 17.91,
           "maximo": 33.36
         }
@@ -12590,198 +12654,198 @@
     "PF": {
       "Total": {
         "saldo": {
-          "media": 2224725.026737968,
-          "mediana": 1801739.0,
-          "desvio_padrao": 1110351.142743802,
-          "coef_variacao_pct": 49.90959014705151,
+          "media": 2238007.638297872,
+          "mediana": 1807262.0,
+          "desvio_padrao": 1122253.9909679415,
+          "coef_variacao_pct": 50.1452261271761,
           "minimo": 800794.0,
-          "maximo": 4684766.0
+          "maximo": 4718773.0
         },
         "taxa": {
-          "media": 32.71449197860963,
-          "mediana": 32.53,
-          "desvio_padrao": 4.670691175589647,
-          "coef_variacao_pct": 14.277131916471694,
+          "media": 32.74473404255319,
+          "mediana": 32.535,
+          "desvio_padrao": 4.676609612635561,
+          "coef_variacao_pct": 14.282020451160498,
           "minimo": 22.65,
           "maximo": 42.29
         }
       },
       "Cheque especial": {
         "saldo": {
-          "media": 27810.51871657754,
-          "mediana": 25681.0,
-          "desvio_padrao": 6603.291899265538,
-          "coef_variacao_pct": 23.743864566357008,
+          "media": 27910.537234042553,
+          "mediana": 25742.5,
+          "desvio_padrao": 6726.834293999449,
+          "coef_variacao_pct": 24.10141459331966,
           "minimo": 17819.0,
-          "maximo": 46026.0
+          "maximo": 46469.0
         },
         "taxa": {
-          "media": 173.99229946524068,
-          "mediana": 139.02,
-          "desvio_padrao": 61.06568843322587,
-          "coef_variacao_pct": 35.09677647856208,
+          "media": 173.7886170212766,
+          "mediana": 138.89499999999998,
+          "desvio_padrao": 60.9660944712919,
+          "coef_variacao_pct": 35.080602812914925,
           "minimo": 111.73,
           "maximo": 285.17
         }
       },
       "Crédito pessoal não consignado": {
         "saldo": {
-          "media": 171882.2513368984,
-          "mediana": 113155.0,
-          "desvio_padrao": 99148.5324417927,
-          "coef_variacao_pct": 57.68398521116429,
+          "media": 173090.29255319148,
+          "mediana": 114432.5,
+          "desvio_padrao": 100260.77478258815,
+          "coef_variacao_pct": 57.92397326486552,
           "minimo": 67845.0,
           "maximo": 402004.0
         },
         "taxa": {
-          "media": 99.56673796791443,
-          "mediana": 97.15,
-          "desvio_padrao": 20.049254954939705,
-          "coef_variacao_pct": 20.136498758652326,
+          "media": 99.64223404255318,
+          "mediana": 97.29,
+          "desvio_padrao": 20.02235184967016,
+          "coef_variacao_pct": 20.094242207696205,
           "minimo": 66.3,
           "maximo": 141.86
         }
       },
       "Crédito pessoal consignado": {
         "saldo": {
-          "media": 402993.2299465241,
-          "mediana": 335650.0,
-          "desvio_padrao": 190661.7132532149,
-          "coef_variacao_pct": 47.31139361286915,
+          "media": 405127.44680851063,
+          "mediana": 337390.0,
+          "desvio_padrao": 192389.70045859512,
+          "coef_variacao_pct": 47.48868583804713,
           "minimo": 142448.0,
-          "maximo": 798200.0
+          "maximo": 803989.0
         },
         "taxa": {
-          "media": 25.260427807486636,
-          "mediana": 25.5,
-          "desvio_padrao": 3.009568759319522,
-          "coef_variacao_pct": 11.91416385445203,
+          "media": 25.276808510638297,
+          "mediana": 25.515,
+          "desvio_padrao": 3.009899073677384,
+          "coef_variacao_pct": 11.907749637026377,
           "minimo": 18.45,
           "maximo": 29.97
         }
       },
       "Aquisição de veículos": {
         "saldo": {
-          "media": 223102.08556149734,
-          "mediana": 193076.0,
-          "desvio_padrao": 75333.0678825361,
-          "coef_variacao_pct": 33.766187211087626,
+          "media": 224158.8829787234,
+          "mediana": 193079.0,
+          "desvio_padrao": 76515.86589187953,
+          "coef_variacao_pct": 34.134657023225,
           "minimo": 142535.0,
-          "maximo": 417366.0
+          "maximo": 421610.0
         },
         "taxa": {
-          "media": 24.155935828877006,
-          "mediana": 24.79,
-          "desvio_padrao": 2.941464333621514,
-          "coef_variacao_pct": 12.176983555756783,
+          "media": 24.167446808510636,
+          "mediana": 24.795,
+          "desvio_padrao": 2.937831582803929,
+          "coef_variacao_pct": 12.156152058931452,
           "minimo": 18.56,
           "maximo": 29.52
         }
       },
       "Cartão de crédito rotativo": {
         "saldo": {
-          "media": 44340.449197860966,
-          "mediana": 36243.0,
-          "desvio_padrao": 19464.09885971586,
-          "coef_variacao_pct": 43.896936571077475,
+          "media": 44623.26063829787,
+          "mediana": 36315.5,
+          "desvio_padrao": 19795.50129661057,
+          "coef_variacao_pct": 44.361395858242375,
           "minimo": 23842.0,
-          "maximo": 97760.0
+          "maximo": 97758.0
         },
         "taxa": {
-          "media": 361.7050267379679,
-          "mediana": 343.71,
-          "desvio_padrao": 71.74220374543822,
-          "coef_variacao_pct": 19.834450295713154,
+          "media": 362.1526063829787,
+          "mediana": 344.995,
+          "desvio_padrao": 71.81276381800895,
+          "coef_variacao_pct": 19.829420678548555,
           "minimo": 250.18,
           "maximo": 497.73
         }
       },
       "Cartão de crédito parcelado": {
         "saldo": {
-          "media": 32259.754010695186,
-          "mediana": 20206.0,
-          "desvio_padrao": 26452.16214516722,
-          "coef_variacao_pct": 81.99740809058075,
+          "media": 32557.30319148936,
+          "mediana": 20432.0,
+          "desvio_padrao": 26694.93785212795,
+          "coef_variacao_pct": 81.99370106030814,
           "minimo": 7404.0,
           "maximo": 94992.0
         },
         "taxa": {
-          "media": 153.874385026738,
-          "mediana": 164.44,
-          "desvio_padrao": 31.894808574460754,
-          "coef_variacao_pct": 20.727821962647354,
+          "media": 154.09138297872343,
+          "mediana": 164.465,
+          "desvio_padrao": 31.948263846147015,
+          "coef_variacao_pct": 20.733322804013223,
           "minimo": 100.13,
           "maximo": 200.54
         }
       },
       "Desconto de cheques": {
         "saldo": {
-          "media": 1332.5133689839572,
-          "mediana": 1436.0,
-          "desvio_padrao": 267.2962666689306,
-          "coef_variacao_pct": 20.05955609081388,
+          "media": 1332.1382978723404,
+          "mediana": 1434.0,
+          "desvio_padrao": 266.5997862190826,
+          "coef_variacao_pct": 20.012921079206976,
           "minimo": 787.0,
           "maximo": 1694.0
         },
         "taxa": {
-          "media": 47.47283422459894,
-          "mediana": 47.69,
-          "desvio_padrao": 7.636786958025164,
-          "coef_variacao_pct": 16.086646358409375,
+          "media": 47.53010638297872,
+          "mediana": 47.84,
+          "desvio_padrao": 7.656715970562235,
+          "coef_variacao_pct": 16.10919173811112,
           "minimo": 29.54,
           "maximo": 60.95
         }
       },
       "Crédito rural": {
         "saldo": {
-          "media": 255758.36363636365,
-          "mediana": 189716.0,
-          "desvio_padrao": 161187.16897537833,
-          "coef_variacao_pct": 63.02322500176521,
+          "media": 257338.31914893616,
+          "mediana": 190277.0,
+          "desvio_padrao": 162208.55349445634,
+          "coef_variacao_pct": 63.033190715983935,
           "minimo": 66705.0,
           "maximo": 575781.0
         },
         "taxa": {
-          "media": 7.921818181818183,
-          "mediana": 7.56,
-          "desvio_padrao": 2.3499640603728364,
-          "coef_variacao_pct": 29.664453367111772,
+          "media": 7.936436170212767,
+          "mediana": 7.595,
+          "desvio_padrao": 2.3522196960696014,
+          "coef_variacao_pct": 29.638236175804096,
           "minimo": 4.68,
           "maximo": 13.22
         }
       },
       "Financiamento imobiliário": {
         "saldo": {
-          "media": 673921.3422459894,
-          "mediana": 598331.0,
-          "desvio_padrao": 337217.1063768134,
-          "coef_variacao_pct": 50.03805121425062,
+          "media": 678099.7978723404,
+          "mediana": 598339.5,
+          "desvio_padrao": 341159.28066834225,
+          "coef_variacao_pct": 50.31107246142685,
           "minimo": 142455.0,
-          "maximo": 1443006.0
+          "maximo": 1459455.0
         },
         "taxa": {
-          "media": 9.206363636363635,
-          "mediana": 9.37,
-          "desvio_padrao": 1.3552290749361515,
-          "coef_variacao_pct": 14.720568603039071,
+          "media": 9.214255319148936,
+          "mediana": 9.379999999999999,
+          "desvio_padrao": 1.3559249970279104,
+          "coef_variacao_pct": 14.715513626044702,
           "minimo": 6.64,
           "maximo": 11.56
         }
       },
       "Microcrédito": {
         "saldo": {
-          "media": 6249.117647058823,
-          "mediana": 5394.0,
-          "desvio_padrao": 2556.7600332853267,
-          "coef_variacao_pct": 40.91393661773479,
+          "media": 6265.058510638298,
+          "mediana": 5396.5,
+          "desvio_padrao": 2559.265016438447,
+          "coef_variacao_pct": 40.84981827532372,
           "minimo": 2388.0,
           "maximo": 11719.0
         },
         "taxa": {
-          "media": 33.045935828877,
-          "mediana": 33.67,
-          "desvio_padrao": 13.587767884457014,
-          "coef_variacao_pct": 41.117818405322396,
+          "media": 33.16872340425532,
+          "mediana": 33.705,
+          "desvio_padrao": 13.65556882223932,
+          "coef_variacao_pct": 41.17001627047065,
           "minimo": 8.75,
           "maximo": 56.97
         }
@@ -12790,306 +12854,306 @@
     "PJ": {
       "Total": {
         "saldo": {
-          "media": 1738199.668449198,
-          "mediana": 1592340.0,
-          "desvio_padrao": 462155.6547853348,
-          "coef_variacao_pct": 26.5881798952168,
+          "media": 1743516.6382978724,
+          "mediana": 1596523.0,
+          "desvio_padrao": 466646.7857789161,
+          "coef_variacao_pct": 26.76468784573718,
           "minimo": 958884.0,
-          "maximo": 2759442.0
+          "maximo": 2750759.0
         },
         "taxa": {
-          "media": 17.73711229946524,
-          "mediana": 18.2,
-          "desvio_padrao": 2.937812843685814,
-          "coef_variacao_pct": 16.563084193667684,
+          "media": 17.75622340425532,
+          "mediana": 18.21,
+          "desvio_padrao": 2.9415011433894787,
+          "coef_variacao_pct": 16.56602914043389,
           "minimo": 9.98,
           "maximo": 22.74
         }
       },
       "Desconto de duplicatas e recebíveis": {
         "saldo": {
-          "media": 96015.13903743315,
-          "mediana": 72547.0,
-          "desvio_padrao": 62972.57874766685,
-          "coef_variacao_pct": 65.58609337962413,
+          "media": 96445.32978723405,
+          "mediana": 72663.0,
+          "desvio_padrao": 63080.405293712254,
+          "coef_variacao_pct": 65.40534977989351,
           "minimo": 21785.0,
           "maximo": 226474.0
         },
         "taxa": {
-          "media": 22.899251336898395,
-          "mediana": 20.53,
-          "desvio_padrao": 7.14467321509309,
-          "coef_variacao_pct": 31.200466381975634,
+          "media": 22.874680851063832,
+          "mediana": 20.495,
+          "desvio_padrao": 7.133503868205738,
+          "coef_variacao_pct": 31.18515145479715,
           "minimo": 9.4,
           "maximo": 38.17
         }
       },
       "Capital de giro": {
         "saldo": {
-          "media": 383821.2887700535,
-          "mediana": 363144.0,
-          "desvio_padrao": 79582.20685766083,
-          "coef_variacao_pct": 20.734182596457895,
+          "media": 384337.5425531915,
+          "mediana": 363630.0,
+          "desvio_padrao": 79684.13530588994,
+          "coef_variacao_pct": 20.732852371522313,
           "minimo": 250962.0,
           "maximo": 506107.0
         },
         "taxa": {
-          "media": 20.720855614973264,
-          "mediana": 21.63,
-          "desvio_padrao": 4.015679258749186,
-          "coef_variacao_pct": 19.3798911269252,
+          "media": 20.740478723404255,
+          "mediana": 21.68,
+          "desvio_padrao": 4.013955506359222,
+          "coef_variacao_pct": 19.353244251926256,
           "minimo": 10.76,
           "maximo": 29.86
         }
       },
       "Conta garantida": {
         "saldo": {
-          "media": 38384.16577540107,
-          "mediana": 39491.0,
-          "desvio_padrao": 7012.91987256645,
-          "coef_variacao_pct": 18.270345937961636,
+          "media": 38434.0585106383,
+          "mediana": 39612.0,
+          "desvio_padrao": 7027.508146602812,
+          "coef_variacao_pct": 18.284585128207688,
           "minimo": 21481.0,
           "maximo": 50132.0
         },
         "taxa": {
-          "media": 44.052406417112294,
-          "mediana": 41.04,
-          "desvio_padrao": 8.179264175804141,
-          "coef_variacao_pct": 18.567122300558093,
+          "media": 44.11670212765958,
+          "mediana": 41.285,
+          "desvio_padrao": 8.204863614152302,
+          "coef_variacao_pct": 18.598089200797602,
           "minimo": 26.36,
           "maximo": 63.35
         }
       },
       "Cheque especial": {
         "saldo": {
-          "media": 13642.385026737968,
-          "mediana": 14451.0,
-          "desvio_padrao": 3457.477478975685,
-          "coef_variacao_pct": 25.343643887775556,
+          "media": 13686.313829787234,
+          "mediana": 14454.5,
+          "desvio_padrao": 3500.360915298281,
+          "coef_variacao_pct": 25.575629485274614,
           "minimo": 5972.0,
           "maximo": 21818.0
         },
         "taxa": {
-          "media": 282.30160427807493,
-          "mediana": 320.46,
-          "desvio_padrao": 75.67002635661166,
-          "coef_variacao_pct": 26.804674578496048,
+          "media": 282.7668085106383,
+          "mediana": 320.515,
+          "desvio_padrao": 75.73486571551503,
+          "coef_variacao_pct": 26.783506209380903,
           "minimo": 143.66,
           "maximo": 365.83
         }
       },
       "Aquisição de veículos": {
         "saldo": {
-          "media": 58494.07486631016,
-          "mediana": 27944.0,
-          "desvio_padrao": 48135.03996447351,
-          "coef_variacao_pct": 82.29045433146432,
+          "media": 58877.1914893617,
+          "mediana": 28235.0,
+          "desvio_padrao": 48292.71334486317,
+          "coef_variacao_pct": 82.02278696256937,
           "minimo": 14379.0,
           "maximo": 142795.0
         },
         "taxa": {
-          "media": 17.626042780748666,
-          "mediana": 18.43,
-          "desvio_padrao": 2.9381717229305684,
-          "coef_variacao_pct": 16.66949161237523,
+          "media": 17.62936170212766,
+          "mediana": 18.34,
+          "desvio_padrao": 2.930658449680866,
+          "coef_variacao_pct": 16.623735443167913,
           "minimo": 11.19,
           "maximo": 23.01
         }
       },
       "Vendor": {
         "saldo": {
-          "media": 4103.909090909091,
-          "mediana": 3737.0,
-          "desvio_padrao": 1213.9198735637538,
-          "coef_variacao_pct": 29.579599515320847,
+          "media": 4094.9202127659573,
+          "mediana": 3726.5,
+          "desvio_padrao": 1216.9271237900803,
+          "coef_variacao_pct": 29.71796910709755,
           "minimo": 2079.0,
           "maximo": 7298.0
         },
         "taxa": {
-          "media": 14.997967914438503,
-          "mediana": 15.19,
-          "desvio_padrao": 3.327067412731136,
-          "coef_variacao_pct": 22.183454663402618,
+          "media": 15.018882978723406,
+          "mediana": 15.215,
+          "desvio_padrao": 3.330528747848228,
+          "coef_variacao_pct": 22.175608882274684,
           "minimo": 5.6,
           "maximo": 20.31
         }
       },
       "Compror": {
         "saldo": {
-          "media": 14666.29411764706,
-          "mediana": 14462.0,
-          "desvio_padrao": 3421.8401064493055,
-          "coef_variacao_pct": 23.33132063901551,
+          "media": 14685.143617021276,
+          "mediana": 14488.5,
+          "desvio_padrao": 3422.4511505147266,
+          "coef_variacao_pct": 23.30553408104111,
           "minimo": 9131.0,
           "maximo": 24789.0
         },
         "taxa": {
-          "media": 16.346844919786093,
-          "mediana": 16.52,
-          "desvio_padrao": 3.8388629858602563,
-          "coef_variacao_pct": 23.48381601891706,
+          "media": 16.345904255319148,
+          "mediana": 16.5,
+          "desvio_padrao": 3.828606612034516,
+          "coef_variacao_pct": 23.422421618483682,
           "minimo": 6.87,
           "maximo": 23.71
         }
       },
       "Cartão de crédito rotativo": {
         "saldo": {
-          "media": 3274.470588235294,
-          "mediana": 2056.0,
-          "desvio_padrao": 2657.0931976931242,
-          "coef_variacao_pct": 81.14573412995925,
+          "media": 3301.186170212766,
+          "mediana": 2057.0,
+          "desvio_padrao": 2675.2923919204804,
+          "coef_variacao_pct": 81.04033683589721,
           "minimo": 947.0,
           "maximo": 12481.0
         },
         "taxa": {
-          "media": 217.49866310160428,
-          "mediana": 214.38,
-          "desvio_padrao": 65.08225877566696,
-          "coef_variacao_pct": 29.923061524871926,
+          "media": 217.6751595744681,
+          "mediana": 214.485,
+          "desvio_padrao": 64.95310609934685,
+          "coef_variacao_pct": 29.839466398611265,
           "minimo": 67.05,
           "maximo": 391.2
         }
       },
       "Cartão de crédito parcelado": {
         "saldo": {
-          "media": 1197.9304812834225,
-          "mediana": 802.0,
-          "desvio_padrao": 1064.059158595342,
-          "coef_variacao_pct": 88.82478367654063,
+          "media": 1214.2393617021276,
+          "mediana": 820.5,
+          "desvio_padrao": 1084.5093279942512,
+          "coef_variacao_pct": 89.3159423257355,
           "minimo": 73.0,
-          "maximo": 4181.0
+          "maximo": 4249.0
         },
         "taxa": {
-          "media": 106.39786096256685,
-          "mediana": 131.21,
-          "desvio_padrao": 47.14746660455762,
-          "coef_variacao_pct": 44.31241960883514,
+          "media": 106.69143617021277,
+          "mediana": 131.67000000000002,
+          "desvio_padrao": 47.193215325856904,
+          "coef_variacao_pct": 44.233367756495525,
           "minimo": 16.08,
           "maximo": 162.74
         }
       },
       "Adiantamento sobre contratos de câmbio (ACC)": {
         "saldo": {
-          "media": 75296.7486631016,
-          "mediana": 68515.0,
-          "desvio_padrao": 25886.88048309737,
-          "coef_variacao_pct": 34.37981180159903,
+          "media": 75583.6170212766,
+          "mediana": 68551.0,
+          "desvio_padrao": 26115.477492783324,
+          "coef_variacao_pct": 34.55176997606754,
           "minimo": 32008.0,
-          "maximo": 126915.0
+          "maximo": 129228.0
         },
         "taxa": {
-          "media": 4.121711229946524,
+          "media": 4.1321276595744685,
           "mediana": 3.82,
-          "desvio_padrao": 1.3130393462366936,
-          "coef_variacao_pct": 31.856655475927877,
+          "desvio_padrao": 1.3172892863110166,
+          "coef_variacao_pct": 31.87920110015848,
           "minimo": 2.08,
           "maximo": 6.84
         }
       },
       "Financiamento a importações": {
         "saldo": {
-          "media": 5114.0695187165775,
-          "mediana": 5180.0,
-          "desvio_padrao": 1497.971050900088,
-          "coef_variacao_pct": 29.29117497166948,
+          "media": 5131.978723404255,
+          "mediana": 5189.5,
+          "desvio_padrao": 1514.0068556328188,
+          "coef_variacao_pct": 29.501425029847262,
           "minimo": 2511.0,
           "maximo": 8609.0
         },
         "taxa": {
-          "media": 10.759144385026739,
-          "mediana": 10.88,
-          "desvio_padrao": 3.733673465041769,
-          "coef_variacao_pct": 34.7023269827835,
+          "media": 10.763617021276595,
+          "mediana": 10.915,
+          "desvio_padrao": 3.724181954768335,
+          "coef_variacao_pct": 34.59972560716989,
           "minimo": 1.3,
           "maximo": 18.94
         }
       },
       "Financiamento a exportações": {
         "saldo": {
-          "media": 103295.83422459893,
-          "mediana": 105864.0,
-          "desvio_padrao": 26857.584709726092,
-          "coef_variacao_pct": 26.000646503642074,
+          "media": 103422.68085106384,
+          "mediana": 106024.5,
+          "desvio_padrao": 26842.07938270504,
+          "coef_variacao_pct": 25.953764843283828,
           "minimo": 38323.0,
           "maximo": 142477.0
         },
         "taxa": {
-          "media": 12.767326203208555,
-          "mediana": 13.59,
-          "desvio_padrao": 2.8882020517865623,
-          "coef_variacao_pct": 22.621823910637833,
+          "media": 12.766702127659576,
+          "mediana": 13.55,
+          "desvio_padrao": 2.8804819443373018,
+          "coef_variacao_pct": 22.562459087195442,
           "minimo": 6.51,
           "maximo": 18.21
         }
       },
       "Repasse externo": {
         "saldo": {
-          "media": 31629.41176470588,
-          "mediana": 34197.0,
-          "desvio_padrao": 10612.096918974607,
-          "coef_variacao_pct": 33.55135719222025,
+          "media": 31618.787234042553,
+          "mediana": 34194.0,
+          "desvio_padrao": 10584.686805348696,
+          "coef_variacao_pct": 33.47594177790801,
           "minimo": 7972.0,
           "maximo": 52064.0
         },
         "taxa": {
-          "media": 12.765454545454546,
-          "mediana": 13.09,
-          "desvio_padrao": 3.024518477949905,
-          "coef_variacao_pct": 23.69299477100766,
+          "media": 12.782499999999999,
+          "mediana": 13.094999999999999,
+          "desvio_padrao": 3.0254614046835813,
+          "coef_variacao_pct": 23.66877687998108,
           "minimo": 3.37,
           "maximo": 22.93
         }
       },
       "Crédito rural": {
         "saldo": {
-          "media": 70257.89304812835,
-          "mediana": 70451.0,
-          "desvio_padrao": 19117.204552509196,
-          "coef_variacao_pct": 27.210045338839656,
+          "media": 70579.40425531915,
+          "mediana": 70473.0,
+          "desvio_padrao": 19568.97848640749,
+          "coef_variacao_pct": 27.726188245535795,
           "minimo": 38654.0,
-          "maximo": 128923.0
+          "maximo": 130609.0
         },
         "taxa": {
-          "media": 9.6,
-          "mediana": 8.89,
-          "desvio_padrao": 2.492263081782741,
-          "coef_variacao_pct": 25.96107376857022,
+          "media": 9.618297872340426,
+          "mediana": 8.915,
+          "desvio_padrao": 2.4981572409752673,
+          "coef_variacao_pct": 25.972966050045915,
           "minimo": 4.7,
           "maximo": 16.95
         }
       },
       "Financiamento imobiliário": {
         "saldo": {
-          "media": 50524.89304812834,
-          "mediana": 50445.0,
-          "desvio_padrao": 16014.26059342395,
-          "coef_variacao_pct": 31.695783261073494,
+          "media": 50685.664893617024,
+          "mediana": 50798.5,
+          "desvio_padrao": 16122.802696517949,
+          "coef_variacao_pct": 31.809393702060984,
           "minimo": 24861.0,
-          "maximo": 79895.0
+          "maximo": 80782.0
         },
         "taxa": {
-          "media": 10.810802139037435,
+          "media": 10.817021276595746,
           "mediana": 10.95,
-          "desvio_padrao": 1.324151543480929,
-          "coef_variacao_pct": 12.248411602127685,
+          "desvio_padrao": 1.3233564762305166,
+          "coef_variacao_pct": 12.234019351462287,
           "minimo": 6.27,
           "maximo": 13.4
         }
       },
       "Financiamento com recursos do BNDES": {
         "saldo": {
-          "media": 455619.5989304813,
-          "mediana": 435460.0,
-          "desvio_padrao": 77881.09657376319,
-          "coef_variacao_pct": 17.093447418983033,
+          "media": 455857.97872340423,
+          "mediana": 435932.5,
+          "desvio_padrao": 77741.32271911246,
+          "coef_variacao_pct": 17.053847107562127,
           "minimo": 338959.0,
           "maximo": 633368.0
         },
         "taxa": {
-          "media": 10.235935828877006,
-          "mediana": 10.07,
-          "desvio_padrao": 2.405863481711737,
-          "coef_variacao_pct": 23.50408914175155,
+          "media": 10.262925531914894,
+          "mediana": 10.08,
+          "desvio_padrao": 2.427791949166062,
+          "coef_variacao_pct": 23.655944317400458,
           "minimo": 6.19,
           "maximo": 18.74
         }
